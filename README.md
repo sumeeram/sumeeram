@@ -144,7 +144,7 @@ Case studies live on the [portfolio](https://www.sumeeramadushanka.online/projec
 ## Public repositories
 
 <!-- AUTO:PUBLIC_REPOS:START -->
-Auto-synced from the GitHub API · last refresh **2026-12-08 11:04 UTC**
+Auto-synced from the GitHub API · last refresh **2026-12-09 11:46 UTC**
 
 | Repo | Language | Stars | What it is |
 |:---|:---|---:|:---|
